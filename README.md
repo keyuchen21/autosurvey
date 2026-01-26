@@ -3,6 +3,7 @@
 An automated research paper generation and management system that leverages AI to create comprehensive survey papers and manage academic literature.
 
 ## 🚀 Overview
+<img width="1333" height="745" alt="image" src="https://github.com/user-attachments/assets/37f506e3-4e06-44a3-a167-9fdf7d5febc2" />
 
 Auto-Research is a comprehensive toolkit for automating academic research workflows, featuring:
 
